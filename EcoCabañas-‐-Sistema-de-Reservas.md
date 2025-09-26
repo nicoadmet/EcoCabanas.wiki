@@ -37,7 +37,9 @@ Despliegue: Vercel / Render.
 --
 2. Seccion "Nuestras Cabañas"
 
-<img width="1841" height="873" alt="image" src="https://github.com/user-attachments/assets/0bb1d131-934d-401b-bf87-0964e64071b8" />3. Reservar Cabaña
+<img width="1830" height="880" alt="image" src="https://github.com/user-attachments/assets/0ae20026-c311-4916-9bd1-9bba9e553e20" />
+--
+3. Reservar Cabaña
 
 <img width="1268" height="906" alt="image" src="https://github.com/user-attachments/assets/9b4bc83f-72c1-47c7-af3e-ec0d152e9fe4" />
 --
